@@ -2,7 +2,7 @@
 //file:noinspection GroovyAccessibility
 //file:noinspection GrUnresolvedAccess
 plugins {
-    id 'net.fabricmc.fabric-loom' version '1.18-SNAPSHOT'
+    id 'net.fabricmc.fabric-loom' version '1.20.2'
     id 'maven-publish'
 }
 
